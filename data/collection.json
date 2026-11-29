@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 203,
-  "updatedAt": "2026-11-29T01:12:19.665Z",
+  "totalPulls": 204,
+  "updatedAt": "2026-11-29T08:52:57.614Z",
   "lastPull": {
-    "id": 199,
-    "name": "slowking",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/199.png",
+    "id": 755,
+    "name": "morelull",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/755.png",
     "types": [
-      "water",
-      "psychic"
+      "grass",
+      "fairy"
     ],
-    "totalStats": 490,
-    "grade": "R",
-    "pulledAt": "2026-11-29T01:12:19.665Z"
+    "totalStats": 285,
+    "grade": "N",
+    "pulledAt": "2026-11-29T08:52:57.614Z"
   },
   "pulls": [
+    {
+      "id": 755,
+      "name": "morelull",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/755.png",
+      "types": [
+        "grass",
+        "fairy"
+      ],
+      "totalStats": 285,
+      "grade": "N",
+      "pulledAt": "2026-11-29T08:52:57.614Z"
+    },
     {
       "id": 199,
       "name": "slowking",
@@ -119,17 +131,6 @@
       "totalStats": 385,
       "grade": "N",
       "pulledAt": "2026-11-26T10:53:21.566Z"
-    },
-    {
-      "id": 422,
-      "name": "shellos",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/422.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 325,
-      "grade": "N",
-      "pulledAt": "2026-11-26T02:07:14.776Z"
     }
   ],
   "pokemon": {
@@ -2361,10 +2362,10 @@
       "totalStats": 285,
       "grade": "N",
       "pulledAt": "2026-11-06T20:50:11.414Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-06T20:50:11.414Z",
-      "lastPulledAt": "2026-11-06T20:50:11.414Z"
+      "lastPulledAt": "2026-11-29T08:52:57.614Z"
     },
     "762": {
       "id": 762,
