@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 202,
-  "updatedAt": "2026-11-28T19:58:29.611Z",
+  "totalPulls": 203,
+  "updatedAt": "2026-11-29T01:12:19.665Z",
   "lastPull": {
-    "id": 611,
-    "name": "fraxure",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/611.png",
+    "id": 199,
+    "name": "slowking",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/199.png",
     "types": [
-      "dragon"
+      "water",
+      "psychic"
     ],
-    "totalStats": 410,
+    "totalStats": 490,
     "grade": "R",
-    "pulledAt": "2026-11-28T19:58:29.611Z"
+    "pulledAt": "2026-11-29T01:12:19.665Z"
   },
   "pulls": [
+    {
+      "id": 199,
+      "name": "slowking",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/199.png",
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-11-29T01:12:19.665Z"
+    },
     {
       "id": 611,
       "name": "fraxure",
@@ -117,18 +130,6 @@
       "totalStats": 325,
       "grade": "N",
       "pulledAt": "2026-11-26T02:07:14.776Z"
-    },
-    {
-      "id": 658,
-      "name": "greninja",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png",
-      "types": [
-        "water",
-        "dark"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-11-25T18:51:48.446Z"
     }
   ],
   "pokemon": {
@@ -626,6 +627,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-16T21:40:07.060Z",
       "lastPulledAt": "2026-09-19T19:35:45.513Z"
+    },
+    "199": {
+      "id": 199,
+      "name": "slowking",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/199.png",
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-11-29T01:12:19.665Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-29T01:12:19.665Z",
+      "lastPulledAt": "2026-11-29T01:12:19.665Z"
     },
     "202": {
       "id": 202,
