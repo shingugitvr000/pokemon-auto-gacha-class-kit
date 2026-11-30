@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 207,
-  "updatedAt": "2026-11-30T04:27:41.738Z",
+  "totalPulls": 208,
+  "updatedAt": "2026-11-30T16:03:19.795Z",
   "lastPull": {
-    "id": 915,
-    "name": "lechonk",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/915.png",
+    "id": 35,
+    "name": "clefairy",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/35.png",
     "types": [
-      "normal"
+      "fairy"
     ],
-    "totalStats": 254,
+    "totalStats": 323,
     "grade": "N",
-    "pulledAt": "2026-11-30T04:27:41.738Z"
+    "pulledAt": "2026-11-30T16:03:19.795Z"
   },
   "pulls": [
+    {
+      "id": 35,
+      "name": "clefairy",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/35.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 323,
+      "grade": "N",
+      "pulledAt": "2026-11-30T16:03:19.795Z"
+    },
     {
       "id": 915,
       "name": "lechonk",
@@ -118,18 +129,6 @@
       "totalStats": 330,
       "grade": "N",
       "pulledAt": "2026-11-27T21:05:15.746Z"
-    },
-    {
-      "id": 905,
-      "name": "enamorus-incarnate",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/905.png",
-      "types": [
-        "fairy",
-        "flying"
-      ],
-      "totalStats": 580,
-      "grade": "SR",
-      "pulledAt": "2026-11-27T11:58:47.727Z"
     }
   ],
   "pokemon": {
@@ -210,6 +209,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-29T15:09:05.427Z",
       "lastPulledAt": "2026-11-06T00:13:13.857Z"
+    },
+    "35": {
+      "id": 35,
+      "name": "clefairy",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/35.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 323,
+      "grade": "N",
+      "pulledAt": "2026-11-30T16:03:19.795Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-30T16:03:19.795Z",
+      "lastPulledAt": "2026-11-30T16:03:19.795Z"
     },
     "47": {
       "id": 47,
