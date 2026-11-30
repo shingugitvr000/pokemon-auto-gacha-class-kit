@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 206,
-  "updatedAt": "2026-11-29T23:20:30.323Z",
+  "totalPulls": 207,
+  "updatedAt": "2026-11-30T04:27:41.738Z",
   "lastPull": {
-    "id": 343,
-    "name": "baltoy",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/343.png",
+    "id": 915,
+    "name": "lechonk",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/915.png",
     "types": [
-      "ground",
-      "psychic"
+      "normal"
     ],
-    "totalStats": 300,
+    "totalStats": 254,
     "grade": "N",
-    "pulledAt": "2026-11-29T23:20:30.323Z"
+    "pulledAt": "2026-11-30T04:27:41.738Z"
   },
   "pulls": [
+    {
+      "id": 915,
+      "name": "lechonk",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/915.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 254,
+      "grade": "N",
+      "pulledAt": "2026-11-30T04:27:41.738Z"
+    },
     {
       "id": 343,
       "name": "baltoy",
@@ -120,18 +130,6 @@
       "totalStats": 580,
       "grade": "SR",
       "pulledAt": "2026-11-27T11:58:47.727Z"
-    },
-    {
-      "id": 690,
-      "name": "skrelp",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/690.png",
-      "types": [
-        "poison",
-        "water"
-      ],
-      "totalStats": 320,
-      "grade": "N",
-      "pulledAt": "2026-11-27T02:50:21.740Z"
     }
   ],
   "pokemon": {
@@ -2756,6 +2754,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-24T06:40:34.874Z",
       "lastPulledAt": "2026-09-24T06:40:34.874Z"
+    },
+    "915": {
+      "id": 915,
+      "name": "lechonk",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/915.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 254,
+      "grade": "N",
+      "pulledAt": "2026-11-30T04:27:41.738Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-30T04:27:41.738Z",
+      "lastPulledAt": "2026-11-30T04:27:41.738Z"
     },
     "930": {
       "id": 930,
