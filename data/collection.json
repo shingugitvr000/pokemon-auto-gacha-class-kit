@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 209,
-  "updatedAt": "2026-12-01T06:50:38.555Z",
+  "totalPulls": 210,
+  "updatedAt": "2026-12-02T04:15:44.223Z",
   "lastPull": {
-    "id": 705,
-    "name": "sliggoo",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/705.png",
+    "id": 190,
+    "name": "aipom",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/190.png",
     "types": [
-      "dragon"
+      "normal"
     ],
-    "totalStats": 452,
-    "grade": "R",
-    "pulledAt": "2026-12-01T06:50:38.555Z"
+    "totalStats": 360,
+    "grade": "N",
+    "pulledAt": "2026-12-02T04:15:44.223Z"
   },
   "pulls": [
+    {
+      "id": 190,
+      "name": "aipom",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/190.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 360,
+      "grade": "N",
+      "pulledAt": "2026-12-02T04:15:44.223Z"
+    },
     {
       "id": 705,
       "name": "sliggoo",
@@ -117,18 +128,6 @@
       "totalStats": 340,
       "grade": "N",
       "pulledAt": "2026-11-28T12:01:25.790Z"
-    },
-    {
-      "id": 703,
-      "name": "carbink",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/703.png",
-      "types": [
-        "rock",
-        "fairy"
-      ],
-      "totalStats": 500,
-      "grade": "SR",
-      "pulledAt": "2026-11-28T03:17:20.373Z"
     }
   ],
   "pokemon": {
@@ -622,10 +621,10 @@
       "totalStats": 360,
       "grade": "N",
       "pulledAt": "2026-11-19T01:11:32.675Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-19T01:11:32.675Z",
-      "lastPulledAt": "2026-11-19T01:11:32.675Z"
+      "lastPulledAt": "2026-12-02T04:15:44.223Z"
     },
     "196": {
       "id": 196,
