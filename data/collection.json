@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 210,
-  "updatedAt": "2026-12-02T04:15:44.223Z",
+  "totalPulls": 211,
+  "updatedAt": "2026-12-03T04:01:26.719Z",
   "lastPull": {
-    "id": 190,
-    "name": "aipom",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/190.png",
+    "id": 679,
+    "name": "honedge",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/679.png",
     "types": [
-      "normal"
+      "steel",
+      "ghost"
     ],
-    "totalStats": 360,
+    "totalStats": 325,
     "grade": "N",
-    "pulledAt": "2026-12-02T04:15:44.223Z"
+    "pulledAt": "2026-12-03T04:01:26.719Z"
   },
   "pulls": [
+    {
+      "id": 679,
+      "name": "honedge",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/679.png",
+      "types": [
+        "steel",
+        "ghost"
+      ],
+      "totalStats": 325,
+      "grade": "N",
+      "pulledAt": "2026-12-03T04:01:26.719Z"
+    },
     {
       "id": 190,
       "name": "aipom",
@@ -116,18 +129,6 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-11-28T19:58:29.611Z"
-    },
-    {
-      "id": 397,
-      "name": "staravia",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/397.png",
-      "types": [
-        "normal",
-        "flying"
-      ],
-      "totalStats": 340,
-      "grade": "N",
-      "pulledAt": "2026-11-28T12:01:25.790Z"
     }
   ],
   "pokemon": {
@@ -2175,6 +2176,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-26T09:49:16.202Z",
       "lastPulledAt": "2026-09-26T09:49:16.202Z"
+    },
+    "679": {
+      "id": 679,
+      "name": "honedge",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/679.png",
+      "types": [
+        "steel",
+        "ghost"
+      ],
+      "totalStats": 325,
+      "grade": "N",
+      "pulledAt": "2026-12-03T04:01:26.719Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-03T04:01:26.719Z",
+      "lastPulledAt": "2026-12-03T04:01:26.719Z"
     },
     "685": {
       "id": 685,
