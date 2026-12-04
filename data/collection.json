@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 212,
-  "updatedAt": "2026-12-04T05:10:30.900Z",
+  "totalPulls": 213,
+  "updatedAt": "2026-12-04T14:01:33.995Z",
   "lastPull": {
-    "id": 71,
-    "name": "victreebel",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/71.png",
+    "id": 696,
+    "name": "tyrunt",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/696.png",
     "types": [
-      "grass",
-      "poison"
+      "rock",
+      "dragon"
     ],
-    "totalStats": 490,
-    "grade": "R",
-    "pulledAt": "2026-12-04T05:10:30.900Z"
+    "totalStats": 362,
+    "grade": "N",
+    "pulledAt": "2026-12-04T14:01:33.995Z"
   },
   "pulls": [
+    {
+      "id": 696,
+      "name": "tyrunt",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/696.png",
+      "types": [
+        "rock",
+        "dragon"
+      ],
+      "totalStats": 362,
+      "grade": "N",
+      "pulledAt": "2026-12-04T14:01:33.995Z"
+    },
     {
       "id": 71,
       "name": "victreebel",
@@ -118,18 +130,6 @@
       "totalStats": 285,
       "grade": "N",
       "pulledAt": "2026-11-29T08:52:57.614Z"
-    },
-    {
-      "id": 199,
-      "name": "slowking",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/199.png",
-      "types": [
-        "water",
-        "psychic"
-      ],
-      "totalStats": 490,
-      "grade": "R",
-      "pulledAt": "2026-11-29T01:12:19.665Z"
     }
   ],
   "pokemon": {
@@ -2256,6 +2256,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-29T02:18:22.718Z",
       "lastPulledAt": "2026-11-27T02:50:21.740Z"
+    },
+    "696": {
+      "id": 696,
+      "name": "tyrunt",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/696.png",
+      "types": [
+        "rock",
+        "dragon"
+      ],
+      "totalStats": 362,
+      "grade": "N",
+      "pulledAt": "2026-12-04T14:01:33.995Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-04T14:01:33.995Z",
+      "lastPulledAt": "2026-12-04T14:01:33.995Z"
     },
     "697": {
       "id": 697,
