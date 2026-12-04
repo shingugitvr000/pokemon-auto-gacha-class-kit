@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 211,
-  "updatedAt": "2026-12-03T04:01:26.719Z",
+  "totalPulls": 212,
+  "updatedAt": "2026-12-04T05:10:30.900Z",
   "lastPull": {
-    "id": 679,
-    "name": "honedge",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/679.png",
+    "id": 71,
+    "name": "victreebel",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/71.png",
     "types": [
-      "steel",
-      "ghost"
+      "grass",
+      "poison"
     ],
-    "totalStats": 325,
-    "grade": "N",
-    "pulledAt": "2026-12-03T04:01:26.719Z"
+    "totalStats": 490,
+    "grade": "R",
+    "pulledAt": "2026-12-04T05:10:30.900Z"
   },
   "pulls": [
+    {
+      "id": 71,
+      "name": "victreebel",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/71.png",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-04T05:10:30.900Z"
+    },
     {
       "id": 679,
       "name": "honedge",
@@ -118,17 +130,6 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-11-29T01:12:19.665Z"
-    },
-    {
-      "id": 611,
-      "name": "fraxure",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/611.png",
-      "types": [
-        "dragon"
-      ],
-      "totalStats": 410,
-      "grade": "R",
-      "pulledAt": "2026-11-28T19:58:29.611Z"
     }
   ],
   "pokemon": {
@@ -285,6 +286,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-01T18:59:40.588Z",
       "lastPulledAt": "2026-10-01T18:59:40.588Z"
+    },
+    "71": {
+      "id": 71,
+      "name": "victreebel",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/71.png",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-04T05:10:30.900Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-04T05:10:30.900Z",
+      "lastPulledAt": "2026-12-04T05:10:30.900Z"
     },
     "75": {
       "id": 75,
