@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 213,
-  "updatedAt": "2026-12-04T14:01:33.995Z",
+  "totalPulls": 214,
+  "updatedAt": "2026-12-04T21:59:07.125Z",
   "lastPull": {
-    "id": 696,
-    "name": "tyrunt",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/696.png",
+    "id": 625,
+    "name": "bisharp",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/625.png",
     "types": [
-      "rock",
-      "dragon"
+      "dark",
+      "steel"
     ],
-    "totalStats": 362,
-    "grade": "N",
-    "pulledAt": "2026-12-04T14:01:33.995Z"
+    "totalStats": 490,
+    "grade": "R",
+    "pulledAt": "2026-12-04T21:59:07.125Z"
   },
   "pulls": [
+    {
+      "id": 625,
+      "name": "bisharp",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/625.png",
+      "types": [
+        "dark",
+        "steel"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-04T21:59:07.125Z"
+    },
     {
       "id": 696,
       "name": "tyrunt",
@@ -118,18 +130,6 @@
       "totalStats": 510,
       "grade": "SR",
       "pulledAt": "2026-11-29T17:38:16.377Z"
-    },
-    {
-      "id": 755,
-      "name": "morelull",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/755.png",
-      "types": [
-        "grass",
-        "fairy"
-      ],
-      "totalStats": 285,
-      "grade": "N",
-      "pulledAt": "2026-11-29T08:52:57.614Z"
     }
   ],
   "pokemon": {
@@ -2031,10 +2031,10 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-09-16T14:47:04.780Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-16T14:47:04.780Z",
-      "lastPulledAt": "2026-09-16T14:47:04.780Z"
+      "lastPulledAt": "2026-12-04T21:59:07.125Z"
     },
     "632": {
       "id": 632,
