@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 215,
-  "updatedAt": "2026-12-05T03:33:58.993Z",
+  "totalPulls": 216,
+  "updatedAt": "2026-12-05T12:37:23.438Z",
   "lastPull": {
-    "id": 149,
-    "name": "dragonite",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png",
+    "id": 662,
+    "name": "fletchinder",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/662.png",
     "types": [
-      "dragon",
+      "fire",
       "flying"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-05T03:33:58.993Z"
+    "totalStats": 382,
+    "grade": "N",
+    "pulledAt": "2026-12-05T12:37:23.438Z"
   },
   "pulls": [
+    {
+      "id": 662,
+      "name": "fletchinder",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/662.png",
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "totalStats": 382,
+      "grade": "N",
+      "pulledAt": "2026-12-05T12:37:23.438Z"
+    },
     {
       "id": 149,
       "name": "dragonite",
@@ -118,18 +130,6 @@
       "totalStats": 254,
       "grade": "N",
       "pulledAt": "2026-11-30T04:27:41.738Z"
-    },
-    {
-      "id": 343,
-      "name": "baltoy",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/343.png",
-      "types": [
-        "ground",
-        "psychic"
-      ],
-      "totalStats": 300,
-      "grade": "N",
-      "pulledAt": "2026-11-29T23:20:30.323Z"
     }
   ],
   "pokemon": {
@@ -2142,10 +2142,10 @@
       "totalStats": 382,
       "grade": "N",
       "pulledAt": "2026-09-17T14:28:56.555Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-17T14:28:56.555Z",
-      "lastPulledAt": "2026-09-17T14:28:56.555Z"
+      "lastPulledAt": "2026-12-05T12:37:23.438Z"
     },
     "663": {
       "id": 663,
