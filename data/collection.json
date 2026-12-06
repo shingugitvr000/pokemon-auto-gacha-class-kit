@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 219,
-  "updatedAt": "2026-12-06T10:35:31.818Z",
+  "totalPulls": 220,
+  "updatedAt": "2026-12-06T18:52:21.090Z",
   "lastPull": {
-    "id": 687,
-    "name": "malamar",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/687.png",
+    "id": 483,
+    "name": "dialga",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/483.png",
     "types": [
-      "dark",
-      "psychic"
+      "steel",
+      "dragon"
     ],
-    "totalStats": 482,
-    "grade": "R",
-    "pulledAt": "2026-12-06T10:35:31.818Z"
+    "totalStats": 680,
+    "grade": "SSR",
+    "pulledAt": "2026-12-06T18:52:21.090Z"
   },
   "pulls": [
+    {
+      "id": 483,
+      "name": "dialga",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/483.png",
+      "types": [
+        "steel",
+        "dragon"
+      ],
+      "totalStats": 680,
+      "grade": "SSR",
+      "pulledAt": "2026-12-06T18:52:21.090Z"
+    },
     {
       "id": 687,
       "name": "malamar",
@@ -121,17 +133,6 @@
       "totalStats": 325,
       "grade": "N",
       "pulledAt": "2026-12-03T04:01:26.719Z"
-    },
-    {
-      "id": 190,
-      "name": "aipom",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/190.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 360,
-      "grade": "N",
-      "pulledAt": "2026-12-02T04:15:44.223Z"
     }
   ],
   "pokemon": {
@@ -1496,6 +1497,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-23T12:10:34.415Z",
       "lastPulledAt": "2026-09-23T12:10:34.415Z"
+    },
+    "483": {
+      "id": 483,
+      "name": "dialga",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/483.png",
+      "types": [
+        "steel",
+        "dragon"
+      ],
+      "totalStats": 680,
+      "grade": "SSR",
+      "pulledAt": "2026-12-06T18:52:21.090Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-06T18:52:21.090Z",
+      "lastPulledAt": "2026-12-06T18:52:21.090Z"
     },
     "499": {
       "id": 499,
