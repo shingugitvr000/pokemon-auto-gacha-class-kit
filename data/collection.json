@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 218,
-  "updatedAt": "2026-12-06T02:13:36.876Z",
+  "totalPulls": 219,
+  "updatedAt": "2026-12-06T10:35:31.818Z",
   "lastPull": {
-    "id": 145,
-    "name": "zapdos",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/145.png",
+    "id": 687,
+    "name": "malamar",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/687.png",
     "types": [
-      "electric",
-      "flying"
+      "dark",
+      "psychic"
     ],
-    "totalStats": 580,
-    "grade": "SR",
-    "pulledAt": "2026-12-06T02:13:36.876Z"
+    "totalStats": 482,
+    "grade": "R",
+    "pulledAt": "2026-12-06T10:35:31.818Z"
   },
   "pulls": [
+    {
+      "id": 687,
+      "name": "malamar",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/687.png",
+      "types": [
+        "dark",
+        "psychic"
+      ],
+      "totalStats": 482,
+      "grade": "R",
+      "pulledAt": "2026-12-06T10:35:31.818Z"
+    },
     {
       "id": 145,
       "name": "zapdos",
@@ -120,17 +132,6 @@
       "totalStats": 360,
       "grade": "N",
       "pulledAt": "2026-12-02T04:15:44.223Z"
-    },
-    {
-      "id": 705,
-      "name": "sliggoo",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/705.png",
-      "types": [
-        "dragon"
-      ],
-      "totalStats": 452,
-      "grade": "R",
-      "pulledAt": "2026-12-01T06:50:38.555Z"
     }
   ],
   "pokemon": {
@@ -2272,6 +2273,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-23T00:26:09.345Z",
       "lastPulledAt": "2026-11-23T00:26:09.345Z"
+    },
+    "687": {
+      "id": 687,
+      "name": "malamar",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/687.png",
+      "types": [
+        "dark",
+        "psychic"
+      ],
+      "totalStats": 482,
+      "grade": "R",
+      "pulledAt": "2026-12-06T10:35:31.818Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-06T10:35:31.818Z",
+      "lastPulledAt": "2026-12-06T10:35:31.818Z"
     },
     "690": {
       "id": 690,
