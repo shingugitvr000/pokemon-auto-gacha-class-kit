@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 217,
-  "updatedAt": "2026-12-05T20:55:23.686Z",
+  "totalPulls": 218,
+  "updatedAt": "2026-12-06T02:13:36.876Z",
   "lastPull": {
-    "id": 143,
-    "name": "snorlax",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png",
+    "id": 145,
+    "name": "zapdos",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/145.png",
     "types": [
-      "normal"
+      "electric",
+      "flying"
     ],
-    "totalStats": 540,
+    "totalStats": 580,
     "grade": "SR",
-    "pulledAt": "2026-12-05T20:55:23.686Z"
+    "pulledAt": "2026-12-06T02:13:36.876Z"
   },
   "pulls": [
+    {
+      "id": 145,
+      "name": "zapdos",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/145.png",
+      "types": [
+        "electric",
+        "flying"
+      ],
+      "totalStats": 580,
+      "grade": "SR",
+      "pulledAt": "2026-12-06T02:13:36.876Z"
+    },
     {
       "id": 143,
       "name": "snorlax",
@@ -118,17 +131,6 @@
       "totalStats": 452,
       "grade": "R",
       "pulledAt": "2026-12-01T06:50:38.555Z"
-    },
-    {
-      "id": 35,
-      "name": "clefairy",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/35.png",
-      "types": [
-        "fairy"
-      ],
-      "totalStats": 323,
-      "grade": "N",
-      "pulledAt": "2026-11-30T16:03:19.795Z"
     }
   ],
   "pokemon": {
@@ -577,10 +579,10 @@
       "totalStats": 580,
       "grade": "SR",
       "pulledAt": "2026-09-28T08:36:29.763Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-28T08:36:29.763Z",
-      "lastPulledAt": "2026-09-28T08:36:29.763Z"
+      "lastPulledAt": "2026-12-06T02:13:36.876Z"
     },
     "149": {
       "id": 149,
