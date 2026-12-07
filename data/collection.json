@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 222,
-  "updatedAt": "2026-12-07T09:48:48.485Z",
+  "totalPulls": 223,
+  "updatedAt": "2026-12-07T23:27:21.608Z",
   "lastPull": {
-    "id": 786,
-    "name": "tapu-lele",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/786.png",
+    "id": 512,
+    "name": "simisage",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/512.png",
     "types": [
-      "psychic",
-      "fairy"
+      "grass"
     ],
-    "totalStats": 570,
-    "grade": "SR",
-    "pulledAt": "2026-12-07T09:48:48.485Z"
+    "totalStats": 498,
+    "grade": "R",
+    "pulledAt": "2026-12-07T23:27:21.608Z"
   },
   "pulls": [
+    {
+      "id": 512,
+      "name": "simisage",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/512.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 498,
+      "grade": "R",
+      "pulledAt": "2026-12-07T23:27:21.608Z"
+    },
     {
       "id": 786,
       "name": "tapu-lele",
@@ -120,18 +130,6 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-12-04T21:59:07.125Z"
-    },
-    {
-      "id": 696,
-      "name": "tyrunt",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/696.png",
-      "types": [
-        "rock",
-        "dragon"
-      ],
-      "totalStats": 362,
-      "grade": "N",
-      "pulledAt": "2026-12-04T14:01:33.995Z"
     }
   ],
   "pokemon": {
@@ -1574,6 +1572,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-07T06:43:37.835Z",
       "lastPulledAt": "2026-11-07T06:43:37.835Z"
+    },
+    "512": {
+      "id": 512,
+      "name": "simisage",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/512.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 498,
+      "grade": "R",
+      "pulledAt": "2026-12-07T23:27:21.608Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-07T23:27:21.608Z",
+      "lastPulledAt": "2026-12-07T23:27:21.608Z"
     },
     "516": {
       "id": 516,
