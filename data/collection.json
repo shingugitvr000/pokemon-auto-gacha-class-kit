@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 220,
-  "updatedAt": "2026-12-06T18:52:21.090Z",
+  "totalPulls": 221,
+  "updatedAt": "2026-12-07T01:05:48.258Z",
   "lastPull": {
-    "id": 483,
-    "name": "dialga",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/483.png",
+    "id": 562,
+    "name": "yamask",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/562.png",
     "types": [
-      "steel",
-      "dragon"
+      "ghost"
     ],
-    "totalStats": 680,
-    "grade": "SSR",
-    "pulledAt": "2026-12-06T18:52:21.090Z"
+    "totalStats": 303,
+    "grade": "N",
+    "pulledAt": "2026-12-07T01:05:48.258Z"
   },
   "pulls": [
+    {
+      "id": 562,
+      "name": "yamask",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/562.png",
+      "types": [
+        "ghost"
+      ],
+      "totalStats": 303,
+      "grade": "N",
+      "pulledAt": "2026-12-07T01:05:48.258Z"
+    },
     {
       "id": 483,
       "name": "dialga",
@@ -121,18 +131,6 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-12-04T05:10:30.900Z"
-    },
-    {
-      "id": 679,
-      "name": "honedge",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/679.png",
-      "types": [
-        "steel",
-        "ghost"
-      ],
-      "totalStats": 325,
-      "grade": "N",
-      "pulledAt": "2026-12-03T04:01:26.719Z"
     }
   ],
   "pokemon": {
@@ -1777,6 +1775,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-07T18:18:59.089Z",
       "lastPulledAt": "2026-11-07T18:18:59.089Z"
+    },
+    "562": {
+      "id": 562,
+      "name": "yamask",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/562.png",
+      "types": [
+        "ghost"
+      ],
+      "totalStats": 303,
+      "grade": "N",
+      "pulledAt": "2026-12-07T01:05:48.258Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-07T01:05:48.258Z",
+      "lastPulledAt": "2026-12-07T01:05:48.258Z"
     },
     "567": {
       "id": 567,
