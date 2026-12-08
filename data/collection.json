@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 224,
-  "updatedAt": "2026-12-08T08:30:34.570Z",
+  "totalPulls": 225,
+  "updatedAt": "2026-12-08T20:51:44.629Z",
   "lastPull": {
-    "id": 449,
-    "name": "hippopotas",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/449.png",
+    "id": 231,
+    "name": "phanpy",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/231.png",
     "types": [
       "ground"
     ],
     "totalStats": 330,
     "grade": "N",
-    "pulledAt": "2026-12-08T08:30:34.570Z"
+    "pulledAt": "2026-12-08T20:51:44.629Z"
   },
   "pulls": [
+    {
+      "id": 231,
+      "name": "phanpy",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/231.png",
+      "types": [
+        "ground"
+      ],
+      "totalStats": 330,
+      "grade": "N",
+      "pulledAt": "2026-12-08T20:51:44.629Z"
+    },
     {
       "id": 449,
       "name": "hippopotas",
@@ -117,18 +128,6 @@
       "totalStats": 382,
       "grade": "N",
       "pulledAt": "2026-12-05T12:37:23.438Z"
-    },
-    {
-      "id": 149,
-      "name": "dragonite",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png",
-      "types": [
-        "dragon",
-        "flying"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-05T03:33:58.993Z"
     }
   ],
   "pokemon": {
@@ -796,6 +795,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-20T22:46:35.402Z",
       "lastPulledAt": "2026-11-20T22:46:35.402Z"
+    },
+    "231": {
+      "id": 231,
+      "name": "phanpy",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/231.png",
+      "types": [
+        "ground"
+      ],
+      "totalStats": 330,
+      "grade": "N",
+      "pulledAt": "2026-12-08T20:51:44.629Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-08T20:51:44.629Z",
+      "lastPulledAt": "2026-12-08T20:51:44.629Z"
     },
     "239": {
       "id": 239,
