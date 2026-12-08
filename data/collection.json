@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 223,
-  "updatedAt": "2026-12-07T23:27:21.608Z",
+  "totalPulls": 224,
+  "updatedAt": "2026-12-08T08:30:34.570Z",
   "lastPull": {
-    "id": 512,
-    "name": "simisage",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/512.png",
+    "id": 449,
+    "name": "hippopotas",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/449.png",
     "types": [
-      "grass"
+      "ground"
     ],
-    "totalStats": 498,
-    "grade": "R",
-    "pulledAt": "2026-12-07T23:27:21.608Z"
+    "totalStats": 330,
+    "grade": "N",
+    "pulledAt": "2026-12-08T08:30:34.570Z"
   },
   "pulls": [
+    {
+      "id": 449,
+      "name": "hippopotas",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/449.png",
+      "types": [
+        "ground"
+      ],
+      "totalStats": 330,
+      "grade": "N",
+      "pulledAt": "2026-12-08T08:30:34.570Z"
+    },
     {
       "id": 512,
       "name": "simisage",
@@ -118,18 +129,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-12-05T03:33:58.993Z"
-    },
-    {
-      "id": 625,
-      "name": "bisharp",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/625.png",
-      "types": [
-        "dark",
-        "steel"
-      ],
-      "totalStats": 490,
-      "grade": "R",
-      "pulledAt": "2026-12-04T21:59:07.125Z"
     }
   ],
   "pokemon": {
@@ -1354,6 +1353,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-15T17:25:51.948Z",
       "lastPulledAt": "2026-11-15T17:25:51.948Z"
+    },
+    "449": {
+      "id": 449,
+      "name": "hippopotas",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/449.png",
+      "types": [
+        "ground"
+      ],
+      "totalStats": 330,
+      "grade": "N",
+      "pulledAt": "2026-12-08T08:30:34.570Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-08T08:30:34.570Z",
+      "lastPulledAt": "2026-12-08T08:30:34.570Z"
     },
     "450": {
       "id": 450,
