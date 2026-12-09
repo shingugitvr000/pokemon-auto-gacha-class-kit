@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 225,
-  "updatedAt": "2026-12-08T20:51:44.629Z",
+  "totalPulls": 226,
+  "updatedAt": "2026-12-09T05:29:58.012Z",
   "lastPull": {
-    "id": 231,
-    "name": "phanpy",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/231.png",
+    "id": 680,
+    "name": "doublade",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/680.png",
     "types": [
-      "ground"
+      "steel",
+      "ghost"
     ],
-    "totalStats": 330,
-    "grade": "N",
-    "pulledAt": "2026-12-08T20:51:44.629Z"
+    "totalStats": 448,
+    "grade": "R",
+    "pulledAt": "2026-12-09T05:29:58.012Z"
   },
   "pulls": [
+    {
+      "id": 680,
+      "name": "doublade",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/680.png",
+      "types": [
+        "steel",
+        "ghost"
+      ],
+      "totalStats": 448,
+      "grade": "R",
+      "pulledAt": "2026-12-09T05:29:58.012Z"
+    },
     {
       "id": 231,
       "name": "phanpy",
@@ -116,18 +129,6 @@
       "totalStats": 540,
       "grade": "SR",
       "pulledAt": "2026-12-05T20:55:23.686Z"
-    },
-    {
-      "id": 662,
-      "name": "fletchinder",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/662.png",
-      "types": [
-        "fire",
-        "flying"
-      ],
-      "totalStats": 382,
-      "grade": "N",
-      "pulledAt": "2026-12-05T12:37:23.438Z"
     }
   ],
   "pokemon": {
@@ -2314,6 +2315,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-03T04:01:26.719Z",
       "lastPulledAt": "2026-12-03T04:01:26.719Z"
+    },
+    "680": {
+      "id": 680,
+      "name": "doublade",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/680.png",
+      "types": [
+        "steel",
+        "ghost"
+      ],
+      "totalStats": 448,
+      "grade": "R",
+      "pulledAt": "2026-12-09T05:29:58.012Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-09T05:29:58.012Z",
+      "lastPulledAt": "2026-12-09T05:29:58.012Z"
     },
     "685": {
       "id": 685,
