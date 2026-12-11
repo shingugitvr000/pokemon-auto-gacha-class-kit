@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 228,
-  "updatedAt": "2026-12-10T08:31:32.782Z",
+  "totalPulls": 229,
+  "updatedAt": "2026-12-11T01:59:52.523Z",
   "lastPull": {
-    "id": 955,
-    "name": "flittle",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/955.png",
+    "id": 273,
+    "name": "seedot",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/273.png",
     "types": [
-      "psychic"
+      "grass"
     ],
-    "totalStats": 255,
+    "totalStats": 220,
     "grade": "N",
-    "pulledAt": "2026-12-10T08:31:32.782Z"
+    "pulledAt": "2026-12-11T01:59:52.523Z"
   },
   "pulls": [
+    {
+      "id": 273,
+      "name": "seedot",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/273.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 220,
+      "grade": "N",
+      "pulledAt": "2026-12-11T01:59:52.523Z"
+    },
     {
       "id": 955,
       "name": "flittle",
@@ -116,18 +127,6 @@
       "totalStats": 680,
       "grade": "SSR",
       "pulledAt": "2026-12-06T18:52:21.090Z"
-    },
-    {
-      "id": 687,
-      "name": "malamar",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/687.png",
-      "types": [
-        "dark",
-        "psychic"
-      ],
-      "totalStats": 482,
-      "grade": "R",
-      "pulledAt": "2026-12-06T10:35:31.818Z"
     }
   ],
   "pokemon": {
@@ -918,6 +917,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-19T14:48:17.456Z",
       "lastPulledAt": "2026-09-19T14:48:17.456Z"
+    },
+    "273": {
+      "id": 273,
+      "name": "seedot",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/273.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 220,
+      "grade": "N",
+      "pulledAt": "2026-12-11T01:59:52.523Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-11T01:59:52.523Z",
+      "lastPulledAt": "2026-12-11T01:59:52.523Z"
     },
     "275": {
       "id": 275,
